@@ -8,11 +8,11 @@ Problem Statement:
 Spam messages are a common problem in digital communication. This project aims to distinguish unwanted spam messages from legitimate messages using machine learning techniques.
 
 Technologies Used:
-Python
-Jupyter Notebook
-Pandas
-NumPy
-Scikit-learn
+Python,
+Jupyter Notebook,
+Pandas,
+NumPy,
+Scikit-learn,
 Natural Language Processing (NLP)
 
 Machine Learning Approach:
@@ -33,7 +33,7 @@ Project Files:
 ML-project[Anika].ipynb – Jupyter Notebook containing the implementation.
 mail_data.csv – Dataset used for training and testing.
 
-Installation and Usage
+Installation and Usage-
 Clone this repository:
 git clone https://github.com/dabraanika-cyber/Spam-Mail-Classifier.git
 Install the required libraries:
