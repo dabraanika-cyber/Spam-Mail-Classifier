@@ -23,11 +23,11 @@ Model Training: Logistic Regression is used to train the classification model.
 Prediction: The trained model classifies messages as Spam or Ham.
 
 Dataset:
-Total Records: 5,572
-Total Features: 2
-Category: Spam or Ham
-Message: Text content of the message
-Dataset file: mail_data.csv
+Total Records: 5,572;
+Total Features: 2;
+Category: Spam or Ham;
+Message: Text content of the message;
+Dataset file: mail_data.csv;
 
 Project Files:
 ML-project[Anika].ipynb – Jupyter Notebook containing the implementation.
